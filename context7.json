@@ -1,0 +1,10 @@
+{
+  "projectTitle": "HomeCalculators.jl (instabids/home-calculators-julia)",
+  "description": "Zero-dependency pure-Julia package implementing 36 residential trade geometry, sizing, and material-quantity calculators plus Open Home Quote Standard (OHQS v1.11.1) offline validators.",
+  "folders": ["src", "test"],
+  "rules": [
+    "All 36 calculators compute physical dimensions, engineering sizing, and material quantities only — never invented dollar prices or cost estimates.",
+    "Zero third-party runtime dependencies; uses Julia base language only (Test stdlib for tests).",
+    "OHQS validators enforce CC-BY-4.0 license, RFC 0001 forward-only branching, official .gov municipal sources, and verbatim informational disclaimers."
+  ]
+}

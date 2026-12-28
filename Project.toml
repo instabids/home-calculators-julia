@@ -1,0 +1,13 @@
+name = "HomeCalculators"
+uuid = "b7c4a12e-5f39-4d88-9c6b-8e21a0f4d534"
+authors = ["InstaBids Labs, Inc. <opensource@instabids.ai>"]
+version = "1.0.0"
+
+[compat]
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
